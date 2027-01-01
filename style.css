@@ -1,0 +1,153 @@
+:root {
+    /* accent colors */
+    --clr-accent-1: hsl(215, 51%, 70%);
+    --clr-accent-2: hsl(178, 100%, 50%);
+
+    /* neutral colors */
+    --clr-neutral-950: hsl(217, 54%, 11%);
+    --clr-neutral-900: hsl(216, 50%, 16%);
+    --clr-neutral-800: hsl(215, 32%, 27%);
+    --clr-neutral-100: hsl(0, 0%, 100%);
+
+    /* font-family */
+    --font-family-default: "Outfit", sans-serif;
+
+    /* font-size */
+    --fs-400: 1.125rem;
+    --fs-500: 1.25rem;
+    --fs-600: 1.5rem;
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-default);
+    font-size: var(--fs-400);
+    font-weight: 300;
+    background-color: var(--clr-neutral-950);
+    color: var(--clr-accent-1);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Images */
+
+.main-img {
+    width: 100%;
+    display: block;
+}
+
+.avatar {
+    border: 0.15rem solid var(--clr-neutral-100);
+    border-radius: 50%;
+    width: 2.5rem;
+    margin-right: 0.5em;
+}
+
+.hover-img  {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+}
+
+/* Typography */
+
+h1 {
+    font-size: var(--fs-600);
+    font-weight: 600;
+    color: var(--clr-neutral-100);
+    margin: 0.75em 0;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--clr-accent-2);
+}
+
+.name {
+    font-weight: 400;
+    color: var(--clr-neutral-100);
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    color: inherit;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--clr-accent-2);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+
+h1 a:hover,
+.name:hover  {
+    color: var(--clr-accent-2);
+}
+
+.img-wrapper {
+    display: block;
+    overflow: hidden;
+    position: relative;
+    background: var(--clr-accent-2);
+    border-radius: 0.75rem;
+}
+
+.img-wrapper:hover .hover-img{
+    opacity: 1;
+}
+
+.img-wrapper:hover .main-img{
+    opacity: 0.5;
+}
+
+
+/* Layout */
+
+.container {
+    background-color: var(--clr-neutral-900);
+    width: min(95%, 22rem);
+    padding: 1.5em;
+    border-radius: 1rem;
+}
+
+.flex-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.time {
+    margin-left: auto;
+}
+
+.price-time {
+    margin-top: 1em;
+}
+
+.author {
+    border-top: 0.15rem solid var(--clr-neutral-800);
+    padding-top: 1em;
+    margin-top: 1em;
+}
+
+@media (min-width: 600px) {
+    .container {
+        box-shadow: 0.5rem 1rem 3rem hsla(216, 50%, 16%, 0.5);
+    }
+}
